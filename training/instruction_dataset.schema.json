@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "greenflux-gemma-instruction-v1",
+  "title": "GreenFlux-Gemma instruction pair",
+  "description": "Domain-adaptation dataset for Unsloth LoRA fine-tuning (spec3).",
+  "type": "object",
+  "required": ["instruction", "output"],
+  "properties": {
+    "instruction": {
+      "type": "string",
+      "description": "User or synthetic prompt (stress scenario, pathway question, DE interpretation)."
+    },
+    "input": {
+      "type": "string",
+      "description": "Optional structured context: env vector, gene stats, pathway summary."
+    },
+    "output": {
+      "type": "string",
+      "description": "Target scientific reasoning answer (plain language + mechanism)."
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "task": {
+          "type": "string",
+          "enum": [
+            "stress_interpretation",
+            "pathway_reasoning",
+            "transcriptomics_explanation",
+            "adaptation_logic",
+            "biofuel_tradeoff",
+            "what_if"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "description": "e.g. synthetic, GEO:GSE146789, ATP3, literature_snippet"
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "assemblies": [
+    {
+      "accession": "GCA_023343905.1",
+      "organism": "Chlorella vulgaris",
+      "note": "dataset-1 example assembly (cvul)",
+      "dataset_report_file": "GCA_023343905.1_dataset_report.json",
+      "api_report_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_023343905.1/dataset_report"
+    },
+    {
+      "accession": "GCA_002245075.2",
+      "organism": "Chlorella sorokiniana UTEX 1230",
+      "note": "Alternate sorokiniana assembly for stress / metabolite papers",
+      "dataset_report_file": "GCA_002245075.2_dataset_report.json",
+      "api_report_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_002245075.2/dataset_report"
+    }
+  ]
+}

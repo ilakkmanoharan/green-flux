@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.Python
+.env
+.venv/
+venv/
+.idea/
+.DS_Store
+data/raw/**/*
+!data/raw/.gitkeep
+*.pkl
+models/*.pkl
+
+# Optional reasoning audit (GREENFLUX_LOG_REASONING=1)
+logs/reasoning_audit.jsonl
+
+# Local-only notes, keys, internal specs (never commit)
+private/

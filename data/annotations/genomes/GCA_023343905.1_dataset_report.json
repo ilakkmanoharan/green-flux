@@ -1,0 +1,149 @@
+{
+  "reports": [
+    {
+      "accession": "GCA_023343905.1",
+      "current_accession": "GCA_023343905.1",
+      "source_database": "SOURCE_DATABASE_GENBANK",
+      "organism": {
+        "tax_id": 3077,
+        "organism_name": "Chlorella vulgaris",
+        "infraspecific_names": {
+          "isolate": "211/11P"
+        }
+      },
+      "assembly_info": {
+        "assembly_level": "Scaffold",
+        "assembly_status": "current",
+        "assembly_name": "cvul",
+        "assembly_type": "haploid",
+        "bioproject_lineage": [
+          {
+            "bioprojects": [
+              {
+                "accession": "PRJNA495479",
+                "title": "Genome assembly and annotation of the green alga Chlorella vulgaris"
+              }
+            ]
+          }
+        ],
+        "bioproject_accession": "PRJNA495479",
+        "release_date": "2022-05-16",
+        "submitter": "University Of Verona",
+        "refseq_category": "reference genome",
+        "sequencing_tech": "PacBio RSII; Illumina HiSeq",
+        "assembly_method": "FALCON v. 1.8.7-4-gde85900",
+        "biosample": {
+          "accession": "SAMN10227765",
+          "last_updated": "2019-09-04T12:57:02.233",
+          "publication_date": "2019-09-04T00:00:00.000",
+          "submission_date": "2018-10-10T09:39:04.106",
+          "sample_ids": [
+            {
+              "label": "Sample name",
+              "value": "CV_Genome"
+            },
+            {
+              "db": "SRA",
+              "value": "SRS3956163"
+            }
+          ],
+          "description": {
+            "title": "Plant sample from Chlorella vulgaris",
+            "organism": {
+              "tax_id": 3077,
+              "organism_name": "Chlorella vulgaris"
+            }
+          },
+          "owner": {
+            "name": "University Of Verona",
+            "contacts": [
+              {}
+            ]
+          },
+          "models": [
+            "Plant"
+          ],
+          "bioprojects": [
+            {
+              "accession": "PRJNA495479"
+            }
+          ],
+          "package": "Plant.1.0",
+          "attributes": [
+            {
+              "name": "isolate",
+              "value": "211/11P"
+            },
+            {
+              "name": "dev_stage",
+              "value": "exponential phase"
+            },
+            {
+              "name": "geo_loc_name",
+              "value": "Sweden"
+            },
+            {
+              "name": "tissue",
+              "value": "Whole cell"
+            }
+          ],
+          "status": {
+            "status": "live",
+            "when": "2019-09-04T12:57:02.233"
+          },
+          "dev_stage": "exponential phase",
+          "geo_loc_name": "Sweden",
+          "isolate": "211/11P",
+          "tissue": "Whole cell"
+        },
+        "blast_url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch&PROG_DEF=blastn&BLAST_SPEC=GDH_GCA_023343905.1"
+      },
+      "assembly_stats": {
+        "total_sequence_length": "40180792",
+        "total_ungapped_length": "39545849",
+        "number_of_contigs": 55,
+        "contig_n50": 1802178,
+        "contig_l50": 8,
+        "number_of_scaffolds": 43,
+        "scaffold_n50": 2825136,
+        "scaffold_l50": 6,
+        "number_of_component_sequences": 43,
+        "atgc_count": "39545849",
+        "gc_count": "24438764",
+        "gc_percent": 62,
+        "genome_coverage": "150",
+        "number_of_organelles": 2
+      },
+      "organelle_info": [
+        {
+          "description": "Mitochondrion",
+          "total_seq_length": "91560",
+          "submitter": "University Of Verona"
+        },
+        {
+          "description": "Chloroplast",
+          "total_seq_length": "165504",
+          "submitter": "University Of Verona"
+        }
+      ],
+      "annotation_info": {
+        "name": "Annotation submitted by University Of Verona",
+        "provider": "University Of Verona",
+        "release_date": "2022-05-16",
+        "stats": {
+          "gene_counts": {
+            "total": 10809,
+            "protein_coding": 10783,
+            "pseudogene": 26
+          }
+        }
+      },
+      "wgs_info": {
+        "wgs_project_accession": "SIDB01",
+        "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/SIDB00000000.1",
+        "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/SIDB01"
+      }
+    }
+  ],
+  "total_count": 1
+}
